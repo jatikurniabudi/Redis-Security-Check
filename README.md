@@ -7,6 +7,10 @@ Tool CLI Python untuk melakukan **screening otomatis** konfigurasi keamanan Redi
 
 ```bash
 pip install redis --break-system-packages   # atau: pip install redis (di venv)
+
+python3 -m venv myenv
+source myenv/bin/activate
+pip install redis
 ```
 
 ## Cara Pakai
